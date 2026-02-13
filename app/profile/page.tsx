@@ -2,6 +2,7 @@
 
 import { useEffect } from "react";
 import { useRouter } from "next/navigation";
+import Image from "next/image";
 import { useAuth, getCurrentTitle } from "@/lib/use-auth";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -25,9 +26,11 @@ export default function ProfilePage() {
 
       <Card className="mb-4 flex items-center gap-4">
         {user.photoUrl ? (
-          <img
+          <Image
             src={user.photoUrl}
             alt={user.displayName}
+            width={56}
+            height={56}
             className="h-14 w-14 rounded-full"
           />
         ) : (
