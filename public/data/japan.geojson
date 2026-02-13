@@ -1,0 +1,381 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "id": "hokkaido", "name": "北海道" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[140.0, 41.5], [145.5, 41.5], [145.5, 45.5], [140.0, 45.5], [140.0, 41.5]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "aomori", "name": "青森県" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[139.5, 40.2], [141.5, 40.2], [141.5, 41.5], [139.5, 41.5], [139.5, 40.2]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "iwate", "name": "岩手県" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[140.7, 38.7], [142.0, 38.7], [142.0, 40.5], [140.7, 40.5], [140.7, 38.7]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "miyagi", "name": "宮城県" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[140.3, 37.8], [141.7, 37.8], [141.7, 39.0], [140.3, 39.0], [140.3, 37.8]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "akita", "name": "秋田県" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[139.5, 39.0], [140.7, 39.0], [140.7, 40.5], [139.5, 40.5], [139.5, 39.0]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "yamagata", "name": "山形県" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[139.5, 37.7], [140.5, 37.7], [140.5, 39.2], [139.5, 39.2], [139.5, 37.7]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "fukushima", "name": "福島県" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[139.2, 36.8], [141.0, 36.8], [141.0, 37.9], [139.2, 37.9], [139.2, 36.8]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "ibaraki", "name": "茨城県" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[139.7, 35.7], [140.9, 35.7], [140.9, 36.9], [139.7, 36.9], [139.7, 35.7]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "tochigi", "name": "栃木県" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[139.3, 36.2], [140.3, 36.2], [140.3, 37.0], [139.3, 37.0], [139.3, 36.2]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "gunma", "name": "群馬県" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[138.6, 36.0], [139.7, 36.0], [139.7, 37.0], [138.6, 37.0], [138.6, 36.0]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "saitama", "name": "埼玉県" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[138.9, 35.7], [139.9, 35.7], [139.9, 36.3], [138.9, 36.3], [138.9, 35.7]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "chiba", "name": "千葉県" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[139.8, 34.9], [140.9, 34.9], [140.9, 36.0], [139.8, 36.0], [139.8, 34.9]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "tokyo", "name": "東京都" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[138.9, 35.5], [139.9, 35.5], [139.9, 35.9], [138.9, 35.9], [138.9, 35.5]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "kanagawa", "name": "神奈川県" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[139.0, 35.1], [139.8, 35.1], [139.8, 35.6], [139.0, 35.6], [139.0, 35.1]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "niigata", "name": "新潟県" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[137.8, 37.0], [140.0, 37.0], [140.0, 38.5], [137.8, 38.5], [137.8, 37.0]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "toyama", "name": "富山県" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[136.7, 36.3], [137.8, 36.3], [137.8, 37.0], [136.7, 37.0], [136.7, 36.3]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "ishikawa", "name": "石川県" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[136.2, 36.1], [137.3, 36.1], [137.3, 37.4], [136.2, 37.4], [136.2, 36.1]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "fukui", "name": "福井県" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[135.5, 35.5], [136.8, 35.5], [136.8, 36.3], [135.5, 36.3], [135.5, 35.5]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "yamanashi", "name": "山梨県" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[138.2, 35.2], [139.0, 35.2], [139.0, 35.9], [138.2, 35.9], [138.2, 35.2]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "nagano", "name": "長野県" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[137.5, 35.3], [138.7, 35.3], [138.7, 37.0], [137.5, 37.0], [137.5, 35.3]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "gifu", "name": "岐阜県" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[136.3, 35.1], [137.7, 35.1], [137.7, 36.5], [136.3, 36.5], [136.3, 35.1]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "shizuoka", "name": "静岡県" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[137.5, 34.6], [139.0, 34.6], [139.0, 35.5], [137.5, 35.5], [137.5, 34.6]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "aichi", "name": "愛知県" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[136.7, 34.6], [137.7, 34.6], [137.7, 35.4], [136.7, 35.4], [136.7, 34.6]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "mie", "name": "三重県" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[135.8, 33.7], [137.0, 33.7], [137.0, 35.0], [135.8, 35.0], [135.8, 33.7]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "shiga", "name": "滋賀県" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[135.8, 34.8], [136.5, 34.8], [136.5, 35.6], [135.8, 35.6], [135.8, 34.8]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "kyoto", "name": "京都府" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[134.8, 34.8], [136.1, 34.8], [136.1, 35.8], [134.8, 35.8], [134.8, 34.8]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "osaka", "name": "大阪府" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[135.1, 34.3], [135.8, 34.3], [135.8, 35.0], [135.1, 35.0], [135.1, 34.3]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "hyogo", "name": "兵庫県" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[134.3, 34.2], [135.5, 34.2], [135.5, 35.7], [134.3, 35.7], [134.3, 34.2]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "nara", "name": "奈良県" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[135.6, 34.0], [136.2, 34.0], [136.2, 34.8], [135.6, 34.8], [135.6, 34.0]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "wakayama", "name": "和歌山県" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[135.0, 33.4], [136.0, 33.4], [136.0, 34.4], [135.0, 34.4], [135.0, 33.4]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "tottori", "name": "鳥取県" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[133.2, 35.0], [134.5, 35.0], [134.5, 35.6], [133.2, 35.6], [133.2, 35.0]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "shimane", "name": "島根県" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[131.6, 34.3], [133.4, 34.3], [133.4, 36.1], [131.6, 36.1], [131.6, 34.3]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "okayama", "name": "岡山県" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[133.4, 34.4], [134.4, 34.4], [134.4, 35.3], [133.4, 35.3], [133.4, 34.4]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "hiroshima", "name": "広島県" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[132.0, 34.0], [133.5, 34.0], [133.5, 35.0], [132.0, 35.0], [132.0, 34.0]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "yamaguchi", "name": "山口県" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[130.8, 33.7], [132.2, 33.7], [132.2, 34.8], [130.8, 34.8], [130.8, 33.7]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "tokushima", "name": "徳島県" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[133.5, 33.5], [134.8, 33.5], [134.8, 34.3], [133.5, 34.3], [133.5, 33.5]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "kagawa", "name": "香川県" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[133.5, 34.0], [134.5, 34.0], [134.5, 34.5], [133.5, 34.5], [133.5, 34.0]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "ehime", "name": "愛媛県" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[132.3, 33.0], [133.7, 33.0], [133.7, 34.0], [132.3, 34.0], [132.3, 33.0]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "kochi", "name": "高知県" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[132.5, 32.7], [134.3, 32.7], [134.3, 33.8], [132.5, 33.8], [132.5, 32.7]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "fukuoka", "name": "福岡県" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[130.0, 33.0], [131.2, 33.0], [131.2, 34.0], [130.0, 34.0], [130.0, 33.0]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "saga", "name": "佐賀県" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[129.7, 33.0], [130.5, 33.0], [130.5, 33.5], [129.7, 33.5], [129.7, 33.0]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "nagasaki", "name": "長崎県" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[128.5, 32.5], [130.3, 32.5], [130.3, 34.0], [128.5, 34.0], [128.5, 32.5]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "kumamoto", "name": "熊本県" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[130.0, 32.0], [131.3, 32.0], [131.3, 33.2], [130.0, 33.2], [130.0, 32.0]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "oita", "name": "大分県" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[130.8, 32.7], [132.0, 32.7], [132.0, 33.8], [130.8, 33.8], [130.8, 32.7]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "miyazaki", "name": "宮崎県" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[130.7, 31.3], [131.9, 31.3], [131.9, 32.8], [130.7, 32.8], [130.7, 31.3]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "kagoshima", "name": "鹿児島県" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[129.5, 30.3], [131.2, 30.3], [131.2, 32.1], [129.5, 32.1], [129.5, 30.3]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "okinawa", "name": "沖縄県" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[127.0, 26.0], [128.3, 26.0], [128.3, 27.0], [127.0, 27.0], [127.0, 26.0]]]
+      }
+    }
+  ]
+}
