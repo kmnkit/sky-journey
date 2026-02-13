@@ -1,0 +1,87 @@
+export const PREFECTURES: Record<string, { name: string; nameEn: string; region: string }> = {
+  hokkaido: { name: "北海道", nameEn: "Hokkaido", region: "hokkaido" },
+  aomori: { name: "青森県", nameEn: "Aomori", region: "tohoku" },
+  iwate: { name: "岩手県", nameEn: "Iwate", region: "tohoku" },
+  miyagi: { name: "宮城県", nameEn: "Miyagi", region: "tohoku" },
+  akita: { name: "秋田県", nameEn: "Akita", region: "tohoku" },
+  yamagata: { name: "山形県", nameEn: "Yamagata", region: "tohoku" },
+  fukushima: { name: "福島県", nameEn: "Fukushima", region: "tohoku" },
+  ibaraki: { name: "茨城県", nameEn: "Ibaraki", region: "kanto" },
+  tochigi: { name: "栃木県", nameEn: "Tochigi", region: "kanto" },
+  gunma: { name: "群馬県", nameEn: "Gunma", region: "kanto" },
+  saitama: { name: "埼玉県", nameEn: "Saitama", region: "kanto" },
+  chiba: { name: "千葉県", nameEn: "Chiba", region: "kanto" },
+  tokyo: { name: "東京都", nameEn: "Tokyo", region: "kanto" },
+  kanagawa: { name: "神奈川県", nameEn: "Kanagawa", region: "kanto" },
+  niigata: { name: "新潟県", nameEn: "Niigata", region: "chubu" },
+  toyama: { name: "富山県", nameEn: "Toyama", region: "chubu" },
+  ishikawa: { name: "石川県", nameEn: "Ishikawa", region: "chubu" },
+  fukui: { name: "福井県", nameEn: "Fukui", region: "chubu" },
+  yamanashi: { name: "山梨県", nameEn: "Yamanashi", region: "chubu" },
+  nagano: { name: "長野県", nameEn: "Nagano", region: "chubu" },
+  gifu: { name: "岐阜県", nameEn: "Gifu", region: "chubu" },
+  shizuoka: { name: "静岡県", nameEn: "Shizuoka", region: "chubu" },
+  aichi: { name: "愛知県", nameEn: "Aichi", region: "chubu" },
+  mie: { name: "三重県", nameEn: "Mie", region: "kinki" },
+  shiga: { name: "滋賀県", nameEn: "Shiga", region: "kinki" },
+  kyoto: { name: "京都府", nameEn: "Kyoto", region: "kinki" },
+  osaka: { name: "大阪府", nameEn: "Osaka", region: "kinki" },
+  hyogo: { name: "兵庫県", nameEn: "Hyogo", region: "kinki" },
+  nara: { name: "奈良県", nameEn: "Nara", region: "kinki" },
+  wakayama: { name: "和歌山県", nameEn: "Wakayama", region: "kinki" },
+  tottori: { name: "鳥取県", nameEn: "Tottori", region: "chugoku" },
+  shimane: { name: "島根県", nameEn: "Shimane", region: "chugoku" },
+  okayama: { name: "岡山県", nameEn: "Okayama", region: "chugoku" },
+  hiroshima: { name: "広島県", nameEn: "Hiroshima", region: "chugoku" },
+  yamaguchi: { name: "山口県", nameEn: "Yamaguchi", region: "chugoku" },
+  tokushima: { name: "徳島県", nameEn: "Tokushima", region: "shikoku" },
+  kagawa: { name: "香川県", nameEn: "Kagawa", region: "shikoku" },
+  ehime: { name: "愛媛県", nameEn: "Ehime", region: "shikoku" },
+  kochi: { name: "高知県", nameEn: "Kochi", region: "shikoku" },
+  fukuoka: { name: "福岡県", nameEn: "Fukuoka", region: "kyushu" },
+  saga: { name: "佐賀県", nameEn: "Saga", region: "kyushu" },
+  nagasaki: { name: "長崎県", nameEn: "Nagasaki", region: "kyushu" },
+  kumamoto: { name: "熊本県", nameEn: "Kumamoto", region: "kyushu" },
+  oita: { name: "大分県", nameEn: "Oita", region: "kyushu" },
+  miyazaki: { name: "宮崎県", nameEn: "Miyazaki", region: "kyushu" },
+  kagoshima: { name: "鹿児島県", nameEn: "Kagoshima", region: "kyushu" },
+  okinawa: { name: "沖縄県", nameEn: "Okinawa", region: "okinawa" },
+};
+
+export const REGIONS: Record<string, { name: string; prefectureIds: string[] }> = {
+  hokkaido: { name: "北海道", prefectureIds: ["hokkaido"] },
+  tohoku: { name: "東北", prefectureIds: ["aomori", "iwate", "miyagi", "akita", "yamagata", "fukushima"] },
+  kanto: { name: "関東", prefectureIds: ["ibaraki", "tochigi", "gunma", "saitama", "chiba", "tokyo", "kanagawa"] },
+  chubu: { name: "中部", prefectureIds: ["niigata", "toyama", "ishikawa", "fukui", "yamanashi", "nagano", "gifu", "shizuoka", "aichi"] },
+  kinki: { name: "近畿", prefectureIds: ["mie", "shiga", "kyoto", "osaka", "hyogo", "nara", "wakayama"] },
+  chugoku: { name: "中国", prefectureIds: ["tottori", "shimane", "okayama", "hiroshima", "yamaguchi"] },
+  shikoku: { name: "四国", prefectureIds: ["tokushima", "kagawa", "ehime", "kochi"] },
+  kyushu: { name: "九州", prefectureIds: ["fukuoka", "saga", "nagasaki", "kumamoto", "oita", "miyazaki", "kagoshima"] },
+  okinawa: { name: "沖縄", prefectureIds: ["okinawa"] },
+};
+
+export const TITLES = [
+  { minPrefectures: 1, name: "国内線ルーキー", description: "初めての都道府県を訪問" },
+  { minPrefectures: 10, name: "エリアトラベラー", description: "10都道府県を制覇" },
+  { minPrefectures: 25, name: "ハーフマスター", description: "25都道府県を制覇" },
+  { minPrefectures: 40, name: "グランドトラベラー", description: "40都道府県を制覇" },
+  { minPrefectures: 47, name: "日本一周コンプリーター", description: "全47都道府県を制覇" },
+] as const;
+
+export const AREA_BADGES = [
+  { id: "hokkaido-tohoku", name: "北国マスター", description: "北海道・東北地方を全て制覇", requiredRegions: ["hokkaido", "tohoku"] },
+  { id: "kanto", name: "関東コンプリート", description: "関東地方を全て制覇", requiredRegions: ["kanto"] },
+  { id: "kinki", name: "近畿マスター", description: "近畿地方を全て制覇", requiredRegions: ["kinki"] },
+  { id: "kyushu-okinawa", name: "南国マスター", description: "九州・沖縄地方を全て制覇", requiredRegions: ["kyushu", "okinawa"] },
+  { id: "shikoku", name: "四国遍路マスター", description: "四国地方を全て制覇", requiredRegions: ["shikoku"] },
+] as const;
+
+export const EARTH_CIRCUMFERENCE_KM = 40075;
+
+export const JAL_COLORS = {
+  red: "#E60012",
+  redHover: "#CC0010",
+  navy: "#1A1A2E",
+  navyLight: "#2D2D4A",
+  white: "#FFFFFF",
+} as const;
