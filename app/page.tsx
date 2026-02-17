@@ -15,7 +15,17 @@ export default function LandingPage() {
     }
   }, [user, loading, router]);
 
-  if (loading) return null;
+  if (loading) {
+    return (
+      <div className="flex min-h-screen flex-col items-center justify-center px-6">
+        <div className="h-8 w-8 animate-spin rounded-full border-4 border-jal-red border-t-transparent" />
+      </div>
+    );
+  }
+
+  if (user) {
+    return null;
+  }
 
   return (
     <div className="flex min-h-screen flex-col items-center justify-center px-6 text-center">

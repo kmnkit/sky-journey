@@ -4,7 +4,12 @@ import { useState, useEffect, useCallback } from "react";
 import { useRouter } from "next/navigation";
 import { useAuth, getCurrentTitle } from "@/lib/use-auth";
 import { getVisits, addVisit, removeVisit } from "@/lib/firestore";
-import { JapanGlobe } from "@/components/map/japan-globe";
+import dynamic from "next/dynamic";
+
+const JapanGlobe = dynamic(
+  () => import("@/components/map/japan-globe").then((mod) => ({ default: mod.JapanGlobe })),
+  { ssr: false }
+);
 import { ProgressBar } from "@/components/ui/progress-bar";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";

@@ -1,0 +1,62 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Helper functions
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isAuthenticated() && request.auth.uid == userId;
+    }
+
+    // User documents
+    match /users/{userId} {
+      // Users can read and write their own profile
+      allow read: if isOwner(userId);
+      allow write: if isOwner(userId);
+
+      // Visits subcollection
+      match /visits/{visitId} {
+        allow read: if isOwner(userId);
+        allow create: if isOwner(userId)
+          && request.resource.data.keys().hasAll(['prefectureId', 'prefectureName', 'visitedAt'])
+          && request.resource.data.prefectureId is string
+          && request.resource.data.prefectureName is string;
+        allow update: if isOwner(userId);
+        allow delete: if isOwner(userId);
+      }
+
+      // Stamps subcollection
+      match /stamps/{stampId} {
+        allow read: if isOwner(userId);
+        allow create: if isOwner(userId)
+          && request.resource.data.keys().hasAll(['airportCode', 'airportName', 'collectedAt'])
+          && request.resource.data.airportCode is string
+          && request.resource.data.airportName is string;
+        allow update: if isOwner(userId);
+        allow delete: if isOwner(userId);
+      }
+
+      // Flights subcollection
+      match /flights/{flightId} {
+        allow read: if isOwner(userId);
+        allow create: if isOwner(userId)
+          && request.resource.data.keys().hasAll(['departureAirport', 'arrivalAirport', 'distanceKm'])
+          && request.resource.data.departureAirport is string
+          && request.resource.data.arrivalAirport is string
+          && request.resource.data.distanceKm is number
+          && request.resource.data.distanceKm >= 0;
+        allow update: if isOwner(userId);
+        allow delete: if isOwner(userId);
+      }
+    }
+
+    // Deny all other access
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
